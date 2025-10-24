@@ -1,0 +1,21 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 125C Model Minimum Pulse Width 'clk'
+Slack : -0.538
+TNS   : -772.648
+
+Type  : Slow 1100mV -40C Model Minimum Pulse Width 'clk'
+Slack : -0.538
+TNS   : -796.074
+
+Type  : Fast 1100mV 125C Model Minimum Pulse Width 'clk'
+Slack : -0.086
+TNS   : -77.453
+
+Type  : Fast 1100mV -40C Model Minimum Pulse Width 'clk'
+Slack : -0.094
+TNS   : -88.454
+
+------------------------------------------------------------

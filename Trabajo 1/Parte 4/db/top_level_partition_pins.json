@@ -1,0 +1,225 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "segmentos1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[0]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[1]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[2]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[3]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[4]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[5]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos2[6]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[0]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[1]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[2]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[3]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[4]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[5]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos3[6]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos4[3]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos4[4]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos4[5]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos4[6]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos5[3]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos5[4]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos5[5]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos5[6]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos6[3]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos6[4]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos6[5]",
+					"strict" : false
+				},
+				{
+					"name" : "segmentos6[6]",
+					"strict" : false
+				},
+				{
+					"name" : "led[0]",
+					"strict" : false
+				},
+				{
+					"name" : "led[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led[3]",
+					"strict" : false
+				},
+				{
+					"name" : "led[4]",
+					"strict" : false
+				},
+				{
+					"name" : "led[5]",
+					"strict" : false
+				},
+				{
+					"name" : "led[6]",
+					"strict" : false
+				},
+				{
+					"name" : "led[7]",
+					"strict" : false
+				},
+				{
+					"name" : "led[8]",
+					"strict" : false
+				},
+				{
+					"name" : "led[9]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[0]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[1]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[2]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[3]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[4]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[5]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[6]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[7]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[8]",
+					"strict" : false
+				},
+				{
+					"name" : "switch[9]",
+					"strict" : false
+				},
+				{
+					"name" : "boton",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

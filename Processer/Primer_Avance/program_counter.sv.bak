@@ -1,0 +1,15 @@
+module program_counter(
+	input logic [31:0] NEXTPC,
+	output logic [31:0] PC,
+	input logic clk,
+	input logic rst
+	);
+	
+	begin
+		always @ (posedge clk)
+		if(rst)
+			PC <= 0;
+		else
+			assign PC = NEXTPC
+			
+			

@@ -1,0 +1,47 @@
+# Reading pref.tcl
+# do arithmetic_logic_unit_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Procesador/ALU {C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:44:28 on Sep 28,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/arian/OneDrive/Documentos/Procesador/ALU" C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv 
+# -- Compiling module arithmetic_logic_unit
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(15): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(16): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(17): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(18): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(19): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(20): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(21): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(22): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(23): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(24): (vlog-2110) Illegal reference to net "Res".
+# ** Error: C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit.sv(25): (vlog-2110) Illegal reference to net "Res".
+# End time: 17:44:28 on Sep 28,2025, Elapsed time: 0:00:00
+# Errors: 11, Warnings: 0
+# ** Error: C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./arithmetic_logic_unit_run_msim_rtl_verilog.do line 8
+# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Procesador/ALU {C:/Users/arian/OneDrive/Documentos/Procesador/ALU/arithmetic_logic_unit..."
+vsim -gui -l msim_transcript verilog.vl_resolve
+# vsim -gui -l msim_transcript verilog.vl_resolve 
+# Start time: 17:45:58 on Sep 28,2025
+# ** Fatal: (vsim-3370) Design unit 'vl_resolve' (VHDL PACKAGE) is not allowed at the top level.
+#    Time: 0 ps  Iteration: 0  Root: / File: NOFILE
+# FATAL ERROR while loading design
+# Error loading design
+# End time: 17:45:59 on Sep 28,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# Break key hit
+restart -f -nolist -nowave -nolog -nobreak -novirtuals -noassertions -nofcovers -noatv
+# No Design Loaded!

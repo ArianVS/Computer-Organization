@@ -1,0 +1,90 @@
+`timescale 1ns/1ps
+
+module arithmetic_logic_unit_tb();
+
+    // Declaración de señales
+    reg [31:0] A;
+    reg [31:0] B;
+    reg [3:0] OP;
+    wire [31:0] Res;
+    
+    // Instanciación del módulo bajo prueba
+    arithmetic_logic_unit uut (
+        .A(A),
+        .B(B),
+        .OP(OP),
+        .Res(Res)
+    );
+    
+    initial begin
+        // Inicialización
+        A = 0;
+        B = 0;
+        OP = 0;
+        #10;
+        
+        // Prueba ADD (OP = 0000)
+        OP = 4'b0000;
+        A = 32'd15; B = 32'd10; #10;
+        A = 32'hFFFFFFFF; B = 32'd1; #10;
+        A = 32'h80000000; B = 32'h80000000; #10;
+        
+        // Prueba SLL (OP = 0001)
+        OP = 4'b0001;
+        A = 32'd1; B = 32'd4; #10;
+        A = 32'hF0F0F0F0; B = 32'd8; #10;
+        
+        // Prueba SLT (OP = 0010)
+        OP = 4'b0010;
+        A = 32'd5; B = 32'd10; #10;
+        A = 32'hFFFFFFFF; B = 32'd1; #10;
+        A = 32'd10; B = 32'd5; #10;
+        
+        // Prueba SLTU (OP = 0011)
+        OP = 4'b0011;
+        A = 32'd5; B = 32'd10; #10;
+        A = 32'hFFFFFFFF; B = 32'd1; #10;
+        
+        // Prueba XOR (OP = 0100)
+        OP = 4'b0100;
+        A = 32'hAAAAAAAA; B = 32'h55555555; #10;
+        A = 32'hF0F0F0F0; B = 32'h0F0F0F0F; #10;
+        
+        // Prueba SRL (OP = 0101)
+        OP = 4'b0101;
+        A = 32'h80000000; B = 32'd4; #10;
+        A = 32'hFFFFFFFF; B = 32'd8; #10;
+        
+        // Prueba OR (OP = 0110)
+        OP = 4'b0110;
+        A = 32'hAAAAAAAA; B = 32'h55555555; #10;
+        A = 32'h00000000; B = 32'hFFFFFFFF; #10;
+        
+        // Prueba AND (OP = 0111)
+        OP = 4'b0111;
+        A = 32'hAAAAAAAA; B = 32'h55555555; #10;
+        A = 32'hFFFFFFFF; B = 32'h0F0F0F0F; #10;
+        
+        // Prueba SUB (OP = 1000)
+        OP = 4'b1000;
+        A = 32'd20; B = 32'd5; #10;
+        A = 32'd5; B = 32'd10; #10;
+        A = 32'h80000000; B = 32'd1; #10;
+        
+        // Prueba SRA (OP = 1101)
+        OP = 4'b1101;
+        A = 32'h80000000; B = 32'd4; #10;
+        A = 32'h7FFFFFFF; B = 32'd4; #10;
+        
+        // Prueba operación inválida
+        OP = 4'b1111;
+        A = 32'hAAAAAAAA; B = 32'h55555555; #10;
+        
+        // Casos extremos
+        OP = 4'b0000; A = 32'd0; B = 32'd0; #10;
+        OP = 4'b0110; A = 32'hFFFFFFFF; B = 32'hFFFFFFFF; #10;
+        
+        $finish;
+    end
+    
+endmodule

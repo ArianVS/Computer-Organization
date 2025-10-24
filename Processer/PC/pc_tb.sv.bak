@@ -1,0 +1,25 @@
+`timescale 1ns / 1ps
+
+module pc_tb;
+    
+    // Señales para conectar al DUT (Device Under Test)
+    logic [31:0] PC;
+    logic clk;
+    logic rst;
+    
+    // Instanciar el Program Counter
+    program_counter u0 (
+        .PC(PC),
+        .clk(clk),
+        .rst(rst)
+    );
+    
+    initial begin
+        clk = 0;
+        forever #10 clk = ~clk;  // Toggle cada 10ns = período de 20ns
+		  
+		  rst = 1;#20;
+		  rst = 0;
+    end
+	 
+	 

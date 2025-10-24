@@ -1,0 +1,72 @@
+module top_level (
+    input  logic [9:0] SW,
+    input  logic KEY0,
+    output logic [9:0] LEDR,
+    output logic [6:0] HEX0, HEX1, HEX2, HEX3
+);
+
+    // Reflejo directo
+    assign LEDR = SW;
+
+    // Interpretación como signed o unsigned
+    logic signed [9:0] signed_val;
+    logic [9:0] unsigned_val;
+    logic [13:0] number;
+
+    assign unsigned_val = SW;
+    assign signed_val   = SW;
+
+    always_comb begin
+        if (KEY0) number = unsigned_val;  // sin signo
+        else      number = signed_val;    // con signo
+    end
+
+    // Dígitos hex (solo hasta 10 bits)
+    logic [3:0] digit0, digit1, digit2, digit3;
+    logic [13:0] abs_number;
+
+    assign abs_number = (number < 0) ? -number : number;
+
+    always_comb begin
+        digit0 = abs_number[3:0];
+        digit1 = abs_number[7:4];
+        digit2 = {2'b00, abs_number[9:8]};
+        digit3 = 0; // opcional, o guion si es negativo
+    end
+
+    // Control de signo
+    always_comb begin
+        if (number < 0)
+            HEX3 = 7'b0111111; // "-" en anodo común
+        else
+            HEX3 = hex_to_7seg(digit3);
+    end
+
+    assign HEX2 = hex_to_7seg(digit2);
+    assign HEX1 = hex_to_7seg(digit1);
+    assign HEX0 = hex_to_7seg(digit0);
+
+    // Función HEX -> 7seg (ánodo común)
+    function logic [6:0] hex_to_7seg(input logic [3:0] h);
+        case (h)
+            4'h0: hex_to_7seg = 7'b1000000;
+            4'h1: hex_to_7seg = 7'b1111001;
+            4'h2: hex_to_7seg = 7'b0100100;
+            4'h3: hex_to_7seg = 7'b0110000;
+            4'h4: hex_to_7seg = 7'b0011001;
+            4'h5: hex_to_7seg = 7'b0010010;
+            4'h6: hex_to_7seg = 7'b0000010;
+            4'h7: hex_to_7seg = 7'b1111000;
+            4'h8: hex_to_7seg = 7'b0000000;
+            4'h9: hex_to_7seg = 7'b0010000;
+            4'hA: hex_to_7seg = 7'b0001000;
+            4'hB: hex_to_7seg = 7'b0000011;
+            4'hC: hex_to_7seg = 7'b1000110;
+            4'hD: hex_to_7seg = 7'b0100001;
+            4'hE: hex_to_7seg = 7'b0000110;
+            4'hF: hex_to_7seg = 7'b0001110;
+            default: hex_to_7seg = 7'b1111111; // apagado
+        endcase
+    endfunction
+
+endmodule

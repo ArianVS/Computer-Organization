@@ -1,0 +1,9 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo\ 1/Parte\ 1 {C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level.sv}
+

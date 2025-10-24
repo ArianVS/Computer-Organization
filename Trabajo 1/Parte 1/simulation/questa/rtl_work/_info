@@ -1,0 +1,63 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/simulation/questa
+vtop_level
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1755807868
+!i10b 1
+!s100 gK9g^Bz]2UL]N>R47H^^@1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ib6<8;4NUa6QEG^?TSDaHL1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1755806350
+8C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level.sv
+!i122 0
+L0 1 8
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1755807868.000000
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1|C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level.sv|
+!i113 1
+Z6 o-sv -work work
+Z7 !s92 -sv -work work {+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1}
+Z8 tCvgOpt 0
+vtop_level_tb
+R1
+!s110 1755807869
+!i10b 1
+!s100 T?:YFU`KOeNiPZM8;GnJV2
+R2
+IncFGi8zhejWJV:L=6ZYQ<2
+R3
+S1
+R0
+w1755807681
+8C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level_tb.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level_tb.sv
+!i122 1
+L0 3 24
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level_tb.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1|C:/Users/arian/OneDrive/Documentos/Arqui/Trabajo 1/Parte 1/top_level_tb.sv|
+!i113 1
+R6
+R7
+R8

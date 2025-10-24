@@ -1,0 +1,9 @@
+module adder(
+    input  logic [31:0] A,     // First operand
+    input  logic [31:0] B,     // Second operand
+    output logic [31:0] S,     // Sum output
+);
+    assign B = 4;
+    assign {Cout, S} = A + B + Cin;
+
+endmodule

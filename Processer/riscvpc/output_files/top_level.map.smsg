@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at control_unit.sv(9): always construct contains both blocking and non-blocking assignments File: C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/control_unit.sv Line: 9

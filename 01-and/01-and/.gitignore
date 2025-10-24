@@ -1,0 +1,15 @@
+# Exclude Quartus generated directories and files
+output_files/
+db/
+incremental_db/
+*.sof
+*.pof
+*.jic
+*.rpt
+*.summary
+*.map
+*.fit
+
+# Exclude temporary files
+*_temp/
+*.log

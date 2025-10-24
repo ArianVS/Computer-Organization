@@ -1,0 +1,1177 @@
+// Copyright (C) 2024  Intel Corporation. All rights reserved.
+// Your use of Intel Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Intel Program License 
+// Subscription Agreement, the Intel Quartus Prime License Agreement,
+// the Intel FPGA IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Intel and sold by Intel or its authorized distributors.  Please
+// refer to the applicable agreement for further details, at
+// https://fpgasoftware.intel.com/eula.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus Prime"
+// VERSION "Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition"
+
+// DATE "08/22/2025 15:26:36"
+
+// 
+// Device: Altera 5CGXFC7C6U19A7 Package UFBGA484
+// 
+
+// 
+// This Verilog file should be used for Questa Intel FPGA (SystemVerilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module Hexa (
+	segmentos1,
+	segmentos2,
+	segmentos3,
+	led,
+	switch);
+output 	logic [6:0] segmentos1 ;
+output 	logic [6:0] segmentos2 ;
+output 	logic [6:0] segmentos3 ;
+output 	logic [9:0] led ;
+input 	logic [9:0] switch ;
+
+// Design Ports Information
+// segmentos1[0]	=>  Location: PIN_L15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos1[1]	=>  Location: PIN_L20,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos1[2]	=>  Location: PIN_K15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos1[3]	=>  Location: PIN_D22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos1[4]	=>  Location: PIN_G21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos1[5]	=>  Location: PIN_M17,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos1[6]	=>  Location: PIN_J21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[0]	=>  Location: PIN_E22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[1]	=>  Location: PIN_L19,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[2]	=>  Location: PIN_M16,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[3]	=>  Location: PIN_K21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[4]	=>  Location: PIN_G22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[5]	=>  Location: PIN_M20,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos2[6]	=>  Location: PIN_E21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[0]	=>  Location: PIN_R19,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[1]	=>  Location: PIN_E7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[2]	=>  Location: PIN_R17,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[3]	=>  Location: PIN_R20,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[4]	=>  Location: PIN_V19,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[5]	=>  Location: PIN_R21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// segmentos3[6]	=>  Location: PIN_R16,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[0]	=>  Location: PIN_N18,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[1]	=>  Location: PIN_N16,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[2]	=>  Location: PIN_H21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[3]	=>  Location: PIN_F22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[4]	=>  Location: PIN_L18,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[5]	=>  Location: PIN_P16,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[6]	=>  Location: PIN_L22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[7]	=>  Location: PIN_J22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[8]	=>  Location: PIN_V20,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// led[9]	=>  Location: PIN_T22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[1]	=>  Location: PIN_P21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[0]	=>  Location: PIN_P18,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[2]	=>  Location: PIN_K19,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[3]	=>  Location: PIN_M21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[5]	=>  Location: PIN_N21,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[4]	=>  Location: PIN_G20,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[6]	=>  Location: PIN_M22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[7]	=>  Location: PIN_K22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[8]	=>  Location: PIN_T18,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// switch[9]	=>  Location: PIN_R22,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \~QUARTUS_CREATED_GND~I_combout ;
+wire \switch[0]~input_o ;
+wire \switch[3]~input_o ;
+wire \switch[1]~input_o ;
+wire \switch[2]~input_o ;
+wire \segmentos1~0_combout ;
+wire \segmentos1~1_combout ;
+wire \segmentos1~2_combout ;
+wire \segmentos1~3_combout ;
+wire \segmentos1~4_combout ;
+wire \segmentos1~5_combout ;
+wire \segmentos1~6_combout ;
+wire \switch[5]~input_o ;
+wire \switch[6]~input_o ;
+wire \switch[4]~input_o ;
+wire \switch[7]~input_o ;
+wire \segmentos2~0_combout ;
+wire \segmentos2~1_combout ;
+wire \segmentos2~2_combout ;
+wire \segmentos2~3_combout ;
+wire \segmentos2~4_combout ;
+wire \segmentos2~5_combout ;
+wire \segmentos2~6_combout ;
+wire \switch[8]~input_o ;
+wire \switch[9]~input_o ;
+wire \segmentos3~0_combout ;
+wire \segmentos3~1_combout ;
+wire \Equal32~0_combout ;
+
+
+// Location: IOOBUF_X89_Y30_N5
+cyclonev_io_obuf \segmentos1[0]~output (
+	.i(\segmentos1~0_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[0]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[0]~output .bus_hold = "false";
+defparam \segmentos1[0]~output .open_drain_output = "false";
+defparam \segmentos1[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y29_N22
+cyclonev_io_obuf \segmentos1[1]~output (
+	.i(\segmentos1~1_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[1]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[1]~output .bus_hold = "false";
+defparam \segmentos1[1]~output .open_drain_output = "false";
+defparam \segmentos1[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y30_N22
+cyclonev_io_obuf \segmentos1[2]~output (
+	.i(!\segmentos1~2_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[2]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[2]~output .bus_hold = "false";
+defparam \segmentos1[2]~output .open_drain_output = "false";
+defparam \segmentos1[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y27_N96
+cyclonev_io_obuf \segmentos1[3]~output (
+	.i(\segmentos1~3_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[3]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[3]~output .bus_hold = "false";
+defparam \segmentos1[3]~output .open_drain_output = "false";
+defparam \segmentos1[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y30_N56
+cyclonev_io_obuf \segmentos1[4]~output (
+	.i(\segmentos1~4_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[4]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[4]~output .bus_hold = "false";
+defparam \segmentos1[4]~output .open_drain_output = "false";
+defparam \segmentos1[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y27_N62
+cyclonev_io_obuf \segmentos1[5]~output (
+	.i(\segmentos1~5_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[5]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[5]~output .bus_hold = "false";
+defparam \segmentos1[5]~output .open_drain_output = "false";
+defparam \segmentos1[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y29_N56
+cyclonev_io_obuf \segmentos1[6]~output (
+	.i(\segmentos1~6_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos1[6]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos1[6]~output .bus_hold = "false";
+defparam \segmentos1[6]~output .open_drain_output = "false";
+defparam \segmentos1[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y25_N56
+cyclonev_io_obuf \segmentos2[0]~output (
+	.i(\segmentos2~0_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[0]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[0]~output .bus_hold = "false";
+defparam \segmentos2[0]~output .open_drain_output = "false";
+defparam \segmentos2[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y29_N5
+cyclonev_io_obuf \segmentos2[1]~output (
+	.i(\segmentos2~1_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[1]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[1]~output .bus_hold = "false";
+defparam \segmentos2[1]~output .open_drain_output = "false";
+defparam \segmentos2[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y27_N45
+cyclonev_io_obuf \segmentos2[2]~output (
+	.i(!\segmentos2~2_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[2]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[2]~output .bus_hold = "false";
+defparam \segmentos2[2]~output .open_drain_output = "false";
+defparam \segmentos2[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y29_N39
+cyclonev_io_obuf \segmentos2[3]~output (
+	.i(\segmentos2~3_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[3]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[3]~output .bus_hold = "false";
+defparam \segmentos2[3]~output .open_drain_output = "false";
+defparam \segmentos2[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y30_N39
+cyclonev_io_obuf \segmentos2[4]~output (
+	.i(\segmentos2~4_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[4]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[4]~output .bus_hold = "false";
+defparam \segmentos2[4]~output .open_drain_output = "false";
+defparam \segmentos2[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y25_N22
+cyclonev_io_obuf \segmentos2[5]~output (
+	.i(\segmentos2~5_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[5]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[5]~output .bus_hold = "false";
+defparam \segmentos2[5]~output .open_drain_output = "false";
+defparam \segmentos2[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y27_N79
+cyclonev_io_obuf \segmentos2[6]~output (
+	.i(\segmentos2~6_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos2[6]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos2[6]~output .bus_hold = "false";
+defparam \segmentos2[6]~output .open_drain_output = "false";
+defparam \segmentos2[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N5
+cyclonev_io_obuf \segmentos3[0]~output (
+	.i(\segmentos3~0_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[0]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[0]~output .bus_hold = "false";
+defparam \segmentos3[0]~output .open_drain_output = "false";
+defparam \segmentos3[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X36_Y81_N53
+cyclonev_io_obuf \segmentos3[1]~output (
+	.i(gnd),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[1]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[1]~output .bus_hold = "false";
+defparam \segmentos3[1]~output .open_drain_output = "false";
+defparam \segmentos3[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y8_N22
+cyclonev_io_obuf \segmentos3[2]~output (
+	.i(\segmentos3~1_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[2]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[2]~output .bus_hold = "false";
+defparam \segmentos3[2]~output .open_drain_output = "false";
+defparam \segmentos3[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N39
+cyclonev_io_obuf \segmentos3[3]~output (
+	.i(\segmentos3~0_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[3]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[3]~output .bus_hold = "false";
+defparam \segmentos3[3]~output .open_drain_output = "false";
+defparam \segmentos3[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y4_N62
+cyclonev_io_obuf \segmentos3[4]~output (
+	.i(\switch[8]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[4]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[4]~output .bus_hold = "false";
+defparam \segmentos3[4]~output .open_drain_output = "false";
+defparam \segmentos3[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N56
+cyclonev_io_obuf \segmentos3[5]~output (
+	.i(\Equal32~0_combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[5]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[5]~output .bus_hold = "false";
+defparam \segmentos3[5]~output .open_drain_output = "false";
+defparam \segmentos3[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y8_N5
+cyclonev_io_obuf \segmentos3[6]~output (
+	.i(!\switch[9]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(segmentos3[6]),
+	.obar());
+// synopsys translate_off
+defparam \segmentos3[6]~output .bus_hold = "false";
+defparam \segmentos3[6]~output .open_drain_output = "false";
+defparam \segmentos3[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y23_N22
+cyclonev_io_obuf \led[0]~output (
+	.i(\switch[0]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[0]),
+	.obar());
+// synopsys translate_off
+defparam \led[0]~output .bus_hold = "false";
+defparam \led[0]~output .open_drain_output = "false";
+defparam \led[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y20_N62
+cyclonev_io_obuf \led[1]~output (
+	.i(\switch[1]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[1]),
+	.obar());
+// synopsys translate_off
+defparam \led[1]~output .bus_hold = "false";
+defparam \led[1]~output .open_drain_output = "false";
+defparam \led[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y32_N56
+cyclonev_io_obuf \led[2]~output (
+	.i(\switch[2]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[2]),
+	.obar());
+// synopsys translate_off
+defparam \led[2]~output .bus_hold = "false";
+defparam \led[2]~output .open_drain_output = "false";
+defparam \led[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y25_N39
+cyclonev_io_obuf \led[3]~output (
+	.i(\switch[3]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[3]),
+	.obar());
+// synopsys translate_off
+defparam \led[3]~output .bus_hold = "false";
+defparam \led[3]~output .open_drain_output = "false";
+defparam \led[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y32_N5
+cyclonev_io_obuf \led[4]~output (
+	.i(\switch[4]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[4]),
+	.obar());
+// synopsys translate_off
+defparam \led[4]~output .bus_hold = "false";
+defparam \led[4]~output .open_drain_output = "false";
+defparam \led[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y20_N45
+cyclonev_io_obuf \led[5]~output (
+	.i(\switch[5]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[5]),
+	.obar());
+// synopsys translate_off
+defparam \led[5]~output .bus_hold = "false";
+defparam \led[5]~output .open_drain_output = "false";
+defparam \led[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y21_N56
+cyclonev_io_obuf \led[6]~output (
+	.i(\switch[6]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[6]),
+	.obar());
+// synopsys translate_off
+defparam \led[6]~output .bus_hold = "false";
+defparam \led[6]~output .open_drain_output = "false";
+defparam \led[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y23_N56
+cyclonev_io_obuf \led[7]~output (
+	.i(\switch[7]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[7]),
+	.obar());
+// synopsys translate_off
+defparam \led[7]~output .bus_hold = "false";
+defparam \led[7]~output .open_drain_output = "false";
+defparam \led[7]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y4_N45
+cyclonev_io_obuf \led[8]~output (
+	.i(\switch[8]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[8]),
+	.obar());
+// synopsys translate_off
+defparam \led[8]~output .bus_hold = "false";
+defparam \led[8]~output .open_drain_output = "false";
+defparam \led[8]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y8_N39
+cyclonev_io_obuf \led[9]~output (
+	.i(\switch[9]~input_o ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(led[9]),
+	.obar());
+// synopsys translate_off
+defparam \led[9]~output .bus_hold = "false";
+defparam \led[9]~output .open_drain_output = "false";
+defparam \led[9]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y23_N4
+cyclonev_io_ibuf \switch[0]~input (
+	.i(switch[0]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[0]~input_o ));
+// synopsys translate_off
+defparam \switch[0]~input .bus_hold = "false";
+defparam \switch[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y25_N4
+cyclonev_io_ibuf \switch[3]~input (
+	.i(switch[3]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[3]~input_o ));
+// synopsys translate_off
+defparam \switch[3]~input .bus_hold = "false";
+defparam \switch[3]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y20_N78
+cyclonev_io_ibuf \switch[1]~input (
+	.i(switch[1]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[1]~input_o ));
+// synopsys translate_off
+defparam \switch[1]~input .bus_hold = "false";
+defparam \switch[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y32_N21
+cyclonev_io_ibuf \switch[2]~input (
+	.i(switch[2]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[2]~input_o ));
+// synopsys translate_off
+defparam \switch[2]~input .bus_hold = "false";
+defparam \switch[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N30
+cyclonev_lcell_comb \segmentos1~0 (
+// Equation(s):
+// \segmentos1~0_combout  = ( !\switch[1]~input_o  & ( \switch[2]~input_o  & ( !\switch[0]~input_o  $ (\switch[3]~input_o ) ) ) ) # ( \switch[1]~input_o  & ( !\switch[2]~input_o  & ( (\switch[0]~input_o  & \switch[3]~input_o ) ) ) ) # ( !\switch[1]~input_o  
+// & ( !\switch[2]~input_o  & ( (\switch[0]~input_o  & !\switch[3]~input_o ) ) ) )
+
+	.dataa(gnd),
+	.datab(!\switch[0]~input_o ),
+	.datac(!\switch[3]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[1]~input_o ),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~0 .extended_lut = "off";
+defparam \segmentos1~0 .lut_mask = 64'h30300303C3C30000;
+defparam \segmentos1~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N9
+cyclonev_lcell_comb \segmentos1~1 (
+// Equation(s):
+// \segmentos1~1_combout  = ( \switch[1]~input_o  & ( \switch[2]~input_o  & ( (!\switch[0]~input_o ) # (\switch[3]~input_o ) ) ) ) # ( !\switch[1]~input_o  & ( \switch[2]~input_o  & ( !\switch[3]~input_o  $ (!\switch[0]~input_o ) ) ) ) # ( \switch[1]~input_o 
+//  & ( !\switch[2]~input_o  & ( (\switch[3]~input_o  & \switch[0]~input_o ) ) ) )
+
+	.dataa(!\switch[3]~input_o ),
+	.datab(gnd),
+	.datac(!\switch[0]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[1]~input_o ),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~1 .extended_lut = "off";
+defparam \segmentos1~1 .lut_mask = 64'h000005055A5AF5F5;
+defparam \segmentos1~1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N42
+cyclonev_lcell_comb \segmentos1~2 (
+// Equation(s):
+// \segmentos1~2_combout  = ( \switch[1]~input_o  & ( \switch[2]~input_o  & ( !\switch[3]~input_o  ) ) ) # ( !\switch[1]~input_o  & ( \switch[2]~input_o  & ( (!\switch[3]~input_o ) # (\switch[0]~input_o ) ) ) ) # ( \switch[1]~input_o  & ( !\switch[2]~input_o 
+//  & ( (\switch[3]~input_o ) # (\switch[0]~input_o ) ) ) ) # ( !\switch[1]~input_o  & ( !\switch[2]~input_o  ) )
+
+	.dataa(gnd),
+	.datab(!\switch[0]~input_o ),
+	.datac(!\switch[3]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[1]~input_o ),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~2_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~2 .extended_lut = "off";
+defparam \segmentos1~2 .lut_mask = 64'hFFFF3F3FF3F3F0F0;
+defparam \segmentos1~2 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N51
+cyclonev_lcell_comb \segmentos1~3 (
+// Equation(s):
+// \segmentos1~3_combout  = ( \switch[1]~input_o  & ( \switch[2]~input_o  & ( \switch[0]~input_o  ) ) ) # ( !\switch[1]~input_o  & ( \switch[2]~input_o  & ( (!\switch[3]~input_o  & !\switch[0]~input_o ) ) ) ) # ( \switch[1]~input_o  & ( !\switch[2]~input_o  
+// & ( (\switch[3]~input_o  & !\switch[0]~input_o ) ) ) ) # ( !\switch[1]~input_o  & ( !\switch[2]~input_o  & ( (!\switch[3]~input_o  & \switch[0]~input_o ) ) ) )
+
+	.dataa(!\switch[3]~input_o ),
+	.datab(gnd),
+	.datac(!\switch[0]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[1]~input_o ),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~3_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~3 .extended_lut = "off";
+defparam \segmentos1~3 .lut_mask = 64'h0A0A5050A0A00F0F;
+defparam \segmentos1~3 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N54
+cyclonev_lcell_comb \segmentos1~4 (
+// Equation(s):
+// \segmentos1~4_combout  = ( \switch[1]~input_o  & ( \switch[2]~input_o  & ( (\switch[0]~input_o  & !\switch[3]~input_o ) ) ) ) # ( !\switch[1]~input_o  & ( \switch[2]~input_o  & ( !\switch[3]~input_o  ) ) ) # ( \switch[1]~input_o  & ( !\switch[2]~input_o  
+// & ( (\switch[0]~input_o  & !\switch[3]~input_o ) ) ) ) # ( !\switch[1]~input_o  & ( !\switch[2]~input_o  & ( \switch[0]~input_o  ) ) )
+
+	.dataa(gnd),
+	.datab(!\switch[0]~input_o ),
+	.datac(!\switch[3]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[1]~input_o ),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~4_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~4 .extended_lut = "off";
+defparam \segmentos1~4 .lut_mask = 64'h33333030F0F03030;
+defparam \segmentos1~4 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N3
+cyclonev_lcell_comb \segmentos1~5 (
+// Equation(s):
+// \segmentos1~5_combout  = ( \switch[1]~input_o  & ( \switch[2]~input_o  & ( (!\switch[3]~input_o  & \switch[0]~input_o ) ) ) ) # ( !\switch[1]~input_o  & ( \switch[2]~input_o  & ( (\switch[3]~input_o  & \switch[0]~input_o ) ) ) ) # ( \switch[1]~input_o  & 
+// ( !\switch[2]~input_o  & ( !\switch[3]~input_o  ) ) ) # ( !\switch[1]~input_o  & ( !\switch[2]~input_o  & ( (!\switch[3]~input_o  & \switch[0]~input_o ) ) ) )
+
+	.dataa(!\switch[3]~input_o ),
+	.datab(gnd),
+	.datac(!\switch[0]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[1]~input_o ),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~5_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~5 .extended_lut = "off";
+defparam \segmentos1~5 .lut_mask = 64'h0A0AAAAA05050A0A;
+defparam \segmentos1~5 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N36
+cyclonev_lcell_comb \segmentos1~6 (
+// Equation(s):
+// \segmentos1~6_combout  = ( \switch[2]~input_o  & ( (!\switch[0]~input_o  & (\switch[3]~input_o  & !\switch[1]~input_o )) # (\switch[0]~input_o  & (!\switch[3]~input_o  & \switch[1]~input_o )) ) ) # ( !\switch[2]~input_o  & ( (!\switch[3]~input_o  & 
+// !\switch[1]~input_o ) ) )
+
+	.dataa(gnd),
+	.datab(!\switch[0]~input_o ),
+	.datac(!\switch[3]~input_o ),
+	.datad(!\switch[1]~input_o ),
+	.datae(gnd),
+	.dataf(!\switch[2]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos1~6_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos1~6 .extended_lut = "off";
+defparam \segmentos1~6 .lut_mask = 64'hF000F0000C300C30;
+defparam \segmentos1~6 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y21_N21
+cyclonev_io_ibuf \switch[5]~input (
+	.i(switch[5]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[5]~input_o ));
+// synopsys translate_off
+defparam \switch[5]~input .bus_hold = "false";
+defparam \switch[5]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y21_N38
+cyclonev_io_ibuf \switch[6]~input (
+	.i(switch[6]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[6]~input_o ));
+// synopsys translate_off
+defparam \switch[6]~input .bus_hold = "false";
+defparam \switch[6]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y32_N38
+cyclonev_io_ibuf \switch[4]~input (
+	.i(switch[4]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[4]~input_o ));
+// synopsys translate_off
+defparam \switch[4]~input .bus_hold = "false";
+defparam \switch[4]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y23_N38
+cyclonev_io_ibuf \switch[7]~input (
+	.i(switch[7]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[7]~input_o ));
+// synopsys translate_off
+defparam \switch[7]~input .bus_hold = "false";
+defparam \switch[7]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N39
+cyclonev_lcell_comb \segmentos2~0 (
+// Equation(s):
+// \segmentos2~0_combout  = ( \switch[7]~input_o  & ( (\switch[4]~input_o  & (!\switch[5]~input_o  $ (!\switch[6]~input_o ))) ) ) # ( !\switch[7]~input_o  & ( (!\switch[5]~input_o  & (!\switch[6]~input_o  $ (!\switch[4]~input_o ))) ) )
+
+	.dataa(!\switch[5]~input_o ),
+	.datab(gnd),
+	.datac(!\switch[6]~input_o ),
+	.datad(!\switch[4]~input_o ),
+	.datae(gnd),
+	.dataf(!\switch[7]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~0 .extended_lut = "off";
+defparam \segmentos2~0 .lut_mask = 64'h0AA00AA0005A005A;
+defparam \segmentos2~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N12
+cyclonev_lcell_comb \segmentos2~1 (
+// Equation(s):
+// \segmentos2~1_combout  = ( \switch[5]~input_o  & ( (!\switch[4]~input_o  & ((\switch[6]~input_o ))) # (\switch[4]~input_o  & (\switch[7]~input_o )) ) ) # ( !\switch[5]~input_o  & ( (\switch[6]~input_o  & (!\switch[7]~input_o  $ (!\switch[4]~input_o ))) ) 
+// )
+
+	.dataa(gnd),
+	.datab(!\switch[7]~input_o ),
+	.datac(!\switch[4]~input_o ),
+	.datad(!\switch[6]~input_o ),
+	.datae(gnd),
+	.dataf(!\switch[5]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~1 .extended_lut = "off";
+defparam \segmentos2~1 .lut_mask = 64'h003C003C03F303F3;
+defparam \segmentos2~1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N15
+cyclonev_lcell_comb \segmentos2~2 (
+// Equation(s):
+// \segmentos2~2_combout  = ( \switch[5]~input_o  & ( (!\switch[7]~input_o  & ((\switch[6]~input_o ) # (\switch[4]~input_o ))) # (\switch[7]~input_o  & ((!\switch[6]~input_o ))) ) ) # ( !\switch[5]~input_o  & ( ((!\switch[7]~input_o ) # (!\switch[6]~input_o 
+// )) # (\switch[4]~input_o ) ) )
+
+	.dataa(!\switch[4]~input_o ),
+	.datab(!\switch[7]~input_o ),
+	.datac(!\switch[6]~input_o ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\switch[5]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~2_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~2 .extended_lut = "off";
+defparam \segmentos2~2 .lut_mask = 64'hFDFDFDFD7C7C7C7C;
+defparam \segmentos2~2 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N18
+cyclonev_lcell_comb \segmentos2~3 (
+// Equation(s):
+// \segmentos2~3_combout  = ( \switch[5]~input_o  & ( (!\switch[4]~input_o  & (\switch[7]~input_o  & !\switch[6]~input_o )) # (\switch[4]~input_o  & ((\switch[6]~input_o ))) ) ) # ( !\switch[5]~input_o  & ( (!\switch[7]~input_o  & (!\switch[4]~input_o  $ 
+// (!\switch[6]~input_o ))) ) )
+
+	.dataa(gnd),
+	.datab(!\switch[7]~input_o ),
+	.datac(!\switch[4]~input_o ),
+	.datad(!\switch[6]~input_o ),
+	.datae(gnd),
+	.dataf(!\switch[5]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~3_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~3 .extended_lut = "off";
+defparam \segmentos2~3 .lut_mask = 64'h0CC00CC0300F300F;
+defparam \segmentos2~3 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N21
+cyclonev_lcell_comb \segmentos2~4 (
+// Equation(s):
+// \segmentos2~4_combout  = ( \switch[5]~input_o  & ( (\switch[4]~input_o  & !\switch[7]~input_o ) ) ) # ( !\switch[5]~input_o  & ( (!\switch[6]~input_o  & (\switch[4]~input_o )) # (\switch[6]~input_o  & ((!\switch[7]~input_o ))) ) )
+
+	.dataa(!\switch[4]~input_o ),
+	.datab(gnd),
+	.datac(!\switch[7]~input_o ),
+	.datad(!\switch[6]~input_o ),
+	.datae(gnd),
+	.dataf(!\switch[5]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~4_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~4 .extended_lut = "off";
+defparam \segmentos2~4 .lut_mask = 64'h55F055F050505050;
+defparam \segmentos2~4 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N24
+cyclonev_lcell_comb \segmentos2~5 (
+// Equation(s):
+// \segmentos2~5_combout  = ( \switch[5]~input_o  & ( (!\switch[7]~input_o  & ((!\switch[6]~input_o ) # (\switch[4]~input_o ))) ) ) # ( !\switch[5]~input_o  & ( (\switch[4]~input_o  & (!\switch[7]~input_o  $ (\switch[6]~input_o ))) ) )
+
+	.dataa(gnd),
+	.datab(!\switch[7]~input_o ),
+	.datac(!\switch[4]~input_o ),
+	.datad(!\switch[6]~input_o ),
+	.datae(gnd),
+	.dataf(!\switch[5]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~5_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~5 .extended_lut = "off";
+defparam \segmentos2~5 .lut_mask = 64'h0C030C03CC0CCC0C;
+defparam \segmentos2~5 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y27_N27
+cyclonev_lcell_comb \segmentos2~6 (
+// Equation(s):
+// \segmentos2~6_combout  = ( \switch[5]~input_o  & ( (\switch[4]~input_o  & (!\switch[7]~input_o  & \switch[6]~input_o )) ) ) # ( !\switch[5]~input_o  & ( (!\switch[7]~input_o  & ((!\switch[6]~input_o ))) # (\switch[7]~input_o  & (!\switch[4]~input_o  & 
+// \switch[6]~input_o )) ) )
+
+	.dataa(!\switch[4]~input_o ),
+	.datab(!\switch[7]~input_o ),
+	.datac(!\switch[6]~input_o ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\switch[5]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos2~6_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos2~6 .extended_lut = "off";
+defparam \segmentos2~6 .lut_mask = 64'hC2C2C2C204040404;
+defparam \segmentos2~6 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y6_N21
+cyclonev_io_ibuf \switch[8]~input (
+	.i(switch[8]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[8]~input_o ));
+// synopsys translate_off
+defparam \switch[8]~input .bus_hold = "false";
+defparam \switch[8]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X89_Y8_N55
+cyclonev_io_ibuf \switch[9]~input (
+	.i(switch[9]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\switch[9]~input_o ));
+// synopsys translate_off
+defparam \switch[9]~input .bus_hold = "false";
+defparam \switch[9]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y8_N33
+cyclonev_lcell_comb \segmentos3~0 (
+// Equation(s):
+// \segmentos3~0_combout  = ( !\switch[9]~input_o  & ( \switch[8]~input_o  ) )
+
+	.dataa(!\switch[8]~input_o ),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(!\switch[9]~input_o ),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos3~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos3~0 .extended_lut = "off";
+defparam \segmentos3~0 .lut_mask = 64'h5555000055550000;
+defparam \segmentos3~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y8_N6
+cyclonev_lcell_comb \segmentos3~1 (
+// Equation(s):
+// \segmentos3~1_combout  = ( \switch[9]~input_o  & ( !\switch[8]~input_o  ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\switch[8]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[9]~input_o ),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\segmentos3~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \segmentos3~1 .extended_lut = "off";
+defparam \segmentos3~1 .lut_mask = 64'h0000F0F00000F0F0;
+defparam \segmentos3~1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y8_N12
+cyclonev_lcell_comb \Equal32~0 (
+// Equation(s):
+// \Equal32~0_combout  = ( \switch[9]~input_o  ) # ( !\switch[9]~input_o  & ( \switch[8]~input_o  ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\switch[8]~input_o ),
+	.datad(gnd),
+	.datae(!\switch[9]~input_o ),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Equal32~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Equal32~0 .extended_lut = "off";
+defparam \Equal32~0 .lut_mask = 64'h0F0FFFFF0F0FFFFF;
+defparam \Equal32~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X74_Y19_N3
+cyclonev_lcell_comb \~QUARTUS_CREATED_GND~I (
+// Equation(s):
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\~QUARTUS_CREATED_GND~I_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \~QUARTUS_CREATED_GND~I .extended_lut = "off";
+defparam \~QUARTUS_CREATED_GND~I .lut_mask = 64'h0000000000000000;
+defparam \~QUARTUS_CREATED_GND~I .shared_arith = "off";
+// synopsys translate_on
+
+endmodule

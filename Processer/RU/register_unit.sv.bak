@@ -1,0 +1,15 @@
+module register_unit(
+	input [4:0] rs1,
+	input [4:0] rs2,
+	input [4:0] rd,
+	input [31:0] datawr,
+	input wr,
+	output [31:0] datars1,
+	output [31:0] datars2
+	);
+	
+	wire [1023:0] registers;
+	
+	assign registers = 1024'd0;
+	
+endmodule
