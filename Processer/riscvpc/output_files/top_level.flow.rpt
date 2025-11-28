@@ -1,5 +1,5 @@
 Flow report for top_level
-Thu Oct 23 17:55:23 2025
+Wed Nov 26 17:14:27 2025
 Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
 
 
@@ -41,16 +41,16 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Flow Summary                                                                     ;
 +---------------------------------+------------------------------------------------+
-; Flow Status                     ; Successful - Thu Oct 23 17:55:23 2025          ;
+; Flow Status                     ; Successful - Wed Nov 26 17:14:27 2025          ;
 ; Quartus Prime Version           ; 23.1std.1 Build 993 05/14/2024 SC Lite Edition ;
 ; Revision Name                   ; top_level                                      ;
 ; Top-level Entity Name           ; top_level                                      ;
 ; Family                          ; Cyclone V                                      ;
 ; Device                          ; 5CSEMA5F31C6                                   ;
 ; Timing Models                   ; Final                                          ;
-; Logic utilization (in ALMs)     ; 144 / 32,070 ( < 1 % )                         ;
-; Total registers                 ; 62                                             ;
-; Total pins                      ; 62 / 457 ( 14 % )                              ;
+; Logic utilization (in ALMs)     ; 4,775 / 32,070 ( 15 % )                        ;
+; Total registers                 ; 2029                                           ;
+; Total pins                      ; 90 / 457 ( 20 % )                              ;
 ; Total virtual pins              ; 0                                              ;
 ; Total block memory bits         ; 0 / 4,065,280 ( 0 % )                          ;
 ; Total DSP Blocks                ; 0 / 87 ( 0 % )                                 ;
@@ -58,7 +58,7 @@ https://fpgasoftware.intel.com/eula.
 ; Total HSSI PMA RX Deserializers ; 0                                              ;
 ; Total HSSI TX PCSs              ; 0                                              ;
 ; Total HSSI PMA TX Serializers   ; 0                                              ;
-; Total PLLs                      ; 0 / 6 ( 0 % )                                  ;
+; Total PLLs                      ; 1 / 6 ( 17 % )                                 ;
 ; Total DLLs                      ; 0 / 4 ( 0 % )                                  ;
 +---------------------------------+------------------------------------------------+
 
@@ -68,34 +68,49 @@ https://fpgasoftware.intel.com/eula.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 10/23/2025 17:50:40 ;
+; Start date & time ; 11/26/2025 17:07:39 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; top_level           ;
 +-------------------+---------------------+
 
 
-+------------------------------------------------------------------------------------------------------------------------------------------------+
-; Flow Non-Default Global Settings                                                                                                               ;
-+-------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
-; Assignment Name                     ; Value                                  ; Default Value ; Entity Name ; Section Id                        ;
-+-------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
-; COMPILER_SIGNATURE_ID               ; 10995770589187.176125983808936         ; --            ; --          ; --                                ;
-; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_timing           ;
-; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_boundary_scan    ;
-; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_signal_integrity ;
-; EDA_GENERATE_FUNCTIONAL_NETLIST     ; Off                                    ; --            ; --          ; eda_board_design_symbol           ;
-; EDA_OUTPUT_DATA_FORMAT              ; Systemverilog Hdl                      ; --            ; --          ; eda_simulation                    ;
-; EDA_SIMULATION_TOOL                 ; Questa Intel FPGA (SystemVerilog)      ; <None>        ; --          ; --                                ;
-; EDA_TIME_SCALE                      ; 1 ps                                   ; --            ; --          ; eda_simulation                    ;
-; MAX_CORE_JUNCTION_TEMP              ; 85                                     ; --            ; --          ; --                                ;
-; MIN_CORE_JUNCTION_TEMP              ; 0                                      ; --            ; --          ; --                                ;
-; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; --          ; Top                               ;
-; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family) ; --            ; --          ; Top                               ;
-; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family) ; --            ; --          ; Top                               ;
-; POWER_BOARD_THERMAL_MODEL           ; None (CONSERVATIVE)                    ; --            ; --          ; --                                ;
-; POWER_PRESET_COOLING_SOLUTION       ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW  ; --            ; --          ; --                                ;
-; PROJECT_OUTPUT_DIRECTORY            ; output_files                           ; --            ; --          ; --                                ;
-+-------------------------------------+----------------------------------------+---------------+-------------+-----------------------------------+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                                    ;
++--------------------------------------+------------------------------------------------------------+---------------+-------------+-----------------------------------+
+; Assignment Name                      ; Value                                                      ; Default Value ; Entity Name ; Section Id                        ;
++--------------------------------------+------------------------------------------------------------+---------------+-------------+-----------------------------------+
+; COMPILER_SIGNATURE_ID                ; 10995770589187.176419485802020                             ; --            ; --          ; --                                ;
+; EDA_DESIGN_INSTANCE_NAME             ; NA                                                         ; --            ; --          ; top_level_tb                      ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                                        ; --            ; --          ; eda_board_design_timing           ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                                        ; --            ; --          ; eda_board_design_boundary_scan    ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                                        ; --            ; --          ; eda_board_design_signal_integrity ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST      ; Off                                                        ; --            ; --          ; eda_board_design_symbol           ;
+; EDA_NATIVELINK_SIMULATION_TEST_BENCH ; top_level_tb                                               ; --            ; --          ; eda_simulation                    ;
+; EDA_OUTPUT_DATA_FORMAT               ; Systemverilog Hdl                                          ; --            ; --          ; eda_simulation                    ;
+; EDA_SIMULATION_TOOL                  ; Questa Intel FPGA (SystemVerilog)                          ; <None>        ; --          ; --                                ;
+; EDA_TEST_BENCH_ENABLE_STATUS         ; TEST_BENCH_MODE                                            ; --            ; --          ; eda_simulation                    ;
+; EDA_TEST_BENCH_FILE                  ; top_level_tb.sv                                            ; --            ; --          ; top_level_tb                      ;
+; EDA_TEST_BENCH_MODULE_NAME           ; top_level_tb                                               ; --            ; --          ; top_level_tb                      ;
+; EDA_TEST_BENCH_NAME                  ; top_level_tb                                               ; --            ; --          ; eda_simulation                    ;
+; EDA_TIME_SCALE                       ; 1 ps                                                       ; --            ; --          ; eda_simulation                    ;
+; MAX_CORE_JUNCTION_TEMP               ; 85                                                         ; --            ; --          ; --                                ;
+; MIN_CORE_JUNCTION_TEMP               ; 0                                                          ; --            ; --          ; --                                ;
+; MISC_FILE                            ; vgaClock/synthesis/../vgaClock.cmp                         ; --            ; --          ; --                                ;
+; MISC_FILE                            ; vgaClock/synthesis/../../vgaClock.qsys                     ; --            ; --          ; --                                ;
+; PARTITION_COLOR                      ; -- (Not supported for targeted family)                     ; --            ; color       ; Top                               ;
+; PARTITION_COLOR                      ; -- (Not supported for targeted family)                     ; --            ; --          ; Top                               ;
+; PARTITION_FITTER_PRESERVATION_LEVEL  ; -- (Not supported for targeted family)                     ; --            ; color       ; Top                               ;
+; PARTITION_FITTER_PRESERVATION_LEVEL  ; -- (Not supported for targeted family)                     ; --            ; --          ; Top                               ;
+; PARTITION_NETLIST_TYPE               ; -- (Not supported for targeted family)                     ; --            ; color       ; Top                               ;
+; PARTITION_NETLIST_TYPE               ; -- (Not supported for targeted family)                     ; --            ; --          ; Top                               ;
+; POWER_BOARD_THERMAL_MODEL            ; None (CONSERVATIVE)                                        ; --            ; --          ; --                                ;
+; POWER_PRESET_COOLING_SOLUTION        ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW                      ; --            ; --          ; --                                ;
+; PROJECT_OUTPUT_DIRECTORY             ; output_files                                               ; --            ; --          ; --                                ;
+; SLD_FILE                             ; vgaClock/synthesis/vgaClock.debuginfo                      ; --            ; --          ; --                                ;
+; SLD_INFO                             ; QSYS_NAME vgaClock HAS_SOPCINFO 1 GENERATION_ID 1745791527 ; --            ; vgaClock    ; --                                ;
+; SOPCINFO_FILE                        ; vgaClock/synthesis/../../vgaClock.sopcinfo                 ; --            ; --          ; --                                ;
+; SYNTHESIS_ONLY_QIP                   ; On                                                         ; --            ; --          ; --                                ;
++--------------------------------------+------------------------------------------------------------+---------------+-------------+-----------------------------------+
 
 
 +--------------------------------------------------------------------------------------------------------------------------+
@@ -103,12 +118,12 @@ https://fpgasoftware.intel.com/eula.
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Synthesis ; 00:00:29     ; 1.0                     ; 4873 MB             ; 00:01:04                           ;
-; Fitter               ; 00:03:00     ; 1.0                     ; 6626 MB             ; 00:04:11                           ;
-; Assembler            ; 00:00:36     ; 1.0                     ; 5233 MB             ; 00:00:21                           ;
-; Timing Analyzer      ; 00:00:25     ; 1.2                     ; 5366 MB             ; 00:00:25                           ;
-; EDA Netlist Writer   ; 00:00:04     ; 1.0                     ; 4745 MB             ; 00:00:04                           ;
-; Total                ; 00:04:34     ; --                      ; --                  ; 00:06:05                           ;
+; Analysis & Synthesis ; 00:01:36     ; 1.0                     ; 4908 MB             ; 00:01:26                           ;
+; Fitter               ; 00:04:24     ; 1.2                     ; 6615 MB             ; 00:10:53                           ;
+; Assembler            ; 00:00:18     ; 1.0                     ; 5281 MB             ; 00:00:10                           ;
+; Timing Analyzer      ; 00:00:21     ; 2.8                     ; 5498 MB             ; 00:00:52                           ;
+; EDA Netlist Writer   ; 00:00:03     ; 1.0                     ; 4925 MB             ; 00:00:03                           ;
+; Total                ; 00:06:42     ; --                      ; --                  ; 00:13:24                           ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 

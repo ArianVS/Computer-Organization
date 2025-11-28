@@ -6,7 +6,7 @@ JedecChain;
 	P ActionCode(Ign)
 		Device PartName(SOCVHPS) MfrSpec(OpMask(0));
 	P ActionCode(Cfg)
-		Device PartName(5CSEMA5F31) Path("C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/output_files/") File("top_level.sof") MfrSpec(OpMask(1));
+		Device PartName(5CSEMA5F31) Path("C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/output_files/") File("top_level.sof") MfrSpec(OpMask(1));
 
 ChainEnd;
 

@@ -2,148 +2,132 @@
 Timing Analyzer Summary
 ------------------------------------------------------------
 
-Type  : Slow 1100mV 85C Model Setup 'sw[0]'
-Slack : -21.158
-TNS   : -653.006
+Type  : Slow 1100mV 85C Model Setup 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -29.525
+TNS   : -29.525
 
 Type  : Slow 1100mV 85C Model Setup 'clk'
-Slack : -14.388
-TNS   : -625.159
-
-Type  : Slow 1100mV 85C Model Setup 'program_counter:pc_unit|pc_reg[4]'
-Slack : -11.560
-TNS   : -11.560
+Slack : -17.378
+TNS   : -30650.903
 
 Type  : Slow 1100mV 85C Model Hold 'clk'
-Slack : 0.241
+Slack : 0.359
 TNS   : 0.000
 
-Type  : Slow 1100mV 85C Model Hold 'sw[0]'
-Slack : 0.404
-TNS   : 0.000
-
-Type  : Slow 1100mV 85C Model Hold 'program_counter:pc_unit|pc_reg[4]'
-Slack : 4.965
+Type  : Slow 1100mV 85C Model Hold 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.381
 TNS   : 0.000
 
 Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk'
-Slack : -0.517
-TNS   : -56.287
+Slack : -0.677
+TNS   : -2098.261
 
-Type  : Slow 1100mV 85C Model Minimum Pulse Width 'sw[0]'
-Slack : 0.067
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.500
 TNS   : 0.000
 
-Type  : Slow 1100mV 85C Model Minimum Pulse Width 'program_counter:pc_unit|pc_reg[4]'
-Slack : 0.456
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.286
 TNS   : 0.000
 
-Type  : Slow 1100mV 0C Model Setup 'sw[0]'
-Slack : -20.627
-TNS   : -634.301
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clock'
+Slack : 9.900
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -28.567
+TNS   : -28.567
 
 Type  : Slow 1100mV 0C Model Setup 'clk'
-Slack : -13.922
-TNS   : -599.498
-
-Type  : Slow 1100mV 0C Model Setup 'program_counter:pc_unit|pc_reg[4]'
-Slack : -11.250
-TNS   : -11.250
+Slack : -16.823
+TNS   : -29819.920
 
 Type  : Slow 1100mV 0C Model Hold 'clk'
-Slack : -0.129
-TNS   : -0.258
-
-Type  : Slow 1100mV 0C Model Hold 'sw[0]'
-Slack : 0.301
+Slack : 0.338
 TNS   : 0.000
 
-Type  : Slow 1100mV 0C Model Hold 'program_counter:pc_unit|pc_reg[4]'
-Slack : 4.583
+Type  : Slow 1100mV 0C Model Hold 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.378
 TNS   : 0.000
 
 Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk'
-Slack : -0.492
-TNS   : -54.862
+Slack : -0.683
+TNS   : -2210.253
 
-Type  : Slow 1100mV 0C Model Minimum Pulse Width 'sw[0]'
-Slack : 0.037
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.500
 TNS   : 0.000
 
-Type  : Slow 1100mV 0C Model Minimum Pulse Width 'program_counter:pc_unit|pc_reg[4]'
-Slack : 0.463
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.235
 TNS   : 0.000
 
-Type  : Fast 1100mV 85C Model Setup 'sw[0]'
-Slack : -13.160
-TNS   : -404.161
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clock'
+Slack : 9.926
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -17.247
+TNS   : -17.247
 
 Type  : Fast 1100mV 85C Model Setup 'clk'
-Slack : -9.317
-TNS   : -425.886
+Slack : -10.725
+TNS   : -18596.145
 
-Type  : Fast 1100mV 85C Model Setup 'program_counter:pc_unit|pc_reg[4]'
-Slack : -6.389
-TNS   : -6.389
-
-Type  : Fast 1100mV 85C Model Hold 'sw[0]'
-Slack : 0.167
+Type  : Fast 1100mV 85C Model Hold 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.201
 TNS   : 0.000
 
 Type  : Fast 1100mV 85C Model Hold 'clk'
-Slack : 0.199
-TNS   : 0.000
-
-Type  : Fast 1100mV 85C Model Hold 'program_counter:pc_unit|pc_reg[4]'
-Slack : 2.693
+Slack : 0.210
 TNS   : 0.000
 
 Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk'
-Slack : -0.632
-TNS   : -57.655
+Slack : -0.790
+TNS   : -2405.924
 
-Type  : Fast 1100mV 85C Model Minimum Pulse Width 'sw[0]'
-Slack : -0.279
-TNS   : -10.743
-
-Type  : Fast 1100mV 85C Model Minimum Pulse Width 'program_counter:pc_unit|pc_reg[4]'
-Slack : 0.483
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.500
 TNS   : 0.000
 
-Type  : Fast 1100mV 0C Model Setup 'sw[0]'
-Slack : -11.744
-TNS   : -361.538
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.546
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clock'
+Slack : 9.643
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : -15.465
+TNS   : -15.465
 
 Type  : Fast 1100mV 0C Model Setup 'clk'
-Slack : -8.130
-TNS   : -364.842
+Slack : -9.379
+TNS   : -16322.443
 
-Type  : Fast 1100mV 0C Model Setup 'program_counter:pc_unit|pc_reg[4]'
-Slack : -5.858
-TNS   : -5.858
-
-Type  : Fast 1100mV 0C Model Hold 'sw[0]'
-Slack : 0.155
+Type  : Fast 1100mV 0C Model Hold 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 0.193
 TNS   : 0.000
 
 Type  : Fast 1100mV 0C Model Hold 'clk'
-Slack : 0.186
-TNS   : 0.000
-
-Type  : Fast 1100mV 0C Model Hold 'program_counter:pc_unit|pc_reg[4]'
-Slack : 2.531
+Slack : 0.196
 TNS   : 0.000
 
 Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk'
-Slack : -0.660
-TNS   : -61.353
+Slack : -0.837
+TNS   : -2618.694
 
-Type  : Fast 1100mV 0C Model Minimum Pulse Width 'sw[0]'
-Slack : -0.319
-TNS   : -14.504
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'
+Slack : 1.500
+TNS   : 0.000
 
-Type  : Fast 1100mV 0C Model Minimum Pulse Width 'program_counter:pc_unit|pc_reg[4]'
-Slack : 0.485
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'color_inst|vgaclock|clk|video_pll_0|video_pll|altera_pll_i|general[1].gpll~PLL_OUTPUT_COUNTER|divclk'
+Slack : 5.537
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clock'
+Slack : 9.632
 TNS   : 0.000
 
 ------------------------------------------------------------

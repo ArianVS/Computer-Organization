@@ -8,56 +8,527 @@ z2
 !i10e 25
 !i10f 100
 cModel Technology
-Z0 dC:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/simulation/questa
-vhexa
+Z0 dC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/simulation/questa
+vadder
 Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z2 !s110 1759116221
+Z2 !s110 1763150678
 !i10b 1
-!s100 XeibGfG?a]YV>cf3QX^3_3
+!s100 Rj:YIDkFlFaMcC`7`3@<D3
 Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
-Im=mKIXGcYUnfY7klMGUbd0
+IHHHN1]oA<0;m>9J_[GJ0c0
 Z4 VDg1SIo80bB@j0V0VzS_@n1
 S1
 R0
-w1758925988
-8C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/hexa.sv
-FC:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/hexa.sv
-!i122 1
-L0 1 120
+w1762300494
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/adder.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/adder.sv
+!i122 7
+L0 1 6
 Z5 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z6 !s108 1759116221.000000
-!s107 C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/hexa.sv|
-!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc|C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/hexa.sv|
+Z6 !s108 1763150678.000000
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/adder.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/adder.sv|
 !i113 1
 Z7 o-sv -work work
-Z8 !s92 -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc
+Z8 !s92 -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc
 Z9 tCvgOpt 0
-vtop_level
+valtera_up_avalon_reset_from_locked_signal
 R1
-R2
+Z10 !s110 1763150677
 !i10b 1
-!s100 S>o]:^CoeJJBPYcJACH2]0
+!s100 IPdbFGKeL@IRRa7?SQC^m1
 R3
-IO;SMDYkQ8@=Io9nDPQ8Gg3
+Ib70_d]lahAR=h<c2:8omB0
 R4
 S1
 R0
-w1759116067
-8C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/top_level.sv
-FC:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/top_level.sv
-!i122 0
-L0 1 57
+w1761401247
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/altera_up_avalon_reset_from_locked_signal.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/altera_up_avalon_reset_from_locked_signal.sv
+!i122 3
+L0 28 65
+R5
+r1
+!s85 0
+31
+Z11 !s108 1763150677.000000
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/altera_up_avalon_reset_from_locked_signal.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/altera_up_avalon_reset_from_locked_signal.sv|
+!i113 1
+R7
+Z12 !s92 -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules
+R9
+varithmetic_logic_unit
+R1
+R2
+!i10b 1
+!s100 oNK0NbjdlXiZ8IUo3`^3K0
+R3
+I]O=cX`]`fcUN=[[o`flgR1
+R4
+S1
+R0
+w1763145729
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/arithmetic_logic_unit.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/arithmetic_logic_unit.sv
+!i122 8
+L0 1 26
 R5
 r1
 !s85 0
 31
 R6
-!s107 C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/top_level.sv|
-!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc|C:/Users/arian/OneDrive/Documentos/Procesador/riscvpc/top_level.sv|
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/arithmetic_logic_unit.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/arithmetic_logic_unit.sv|
 !i113 1
 R7
 R8
 R9
+vbranch_unit
+R1
+Z13 !s110 1763150680
+!i10b 1
+!s100 VfeWHc=AcD:Da59Sl:4GD1
+R3
+Ie5?31B3CPiNlo6^OlY2j<0
+R4
+S1
+R0
+w1763145549
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/branch_unit.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/branch_unit.sv
+!i122 14
+L0 1 22
+R5
+r1
+!s85 0
+31
+Z14 !s108 1763150680.000000
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/branch_unit.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/branch_unit.sv|
+!i113 1
+R7
+R8
+R9
+vclock1280x800
+R1
+Z15 !s110 1763150690
+!i10b 1
+!s100 P53<^>TkOIjPZZ>US5=4X2
+R3
+IK^]_D[d[dCGVPF>6RMO?X3
+R4
+S1
+R0
+Z16 w1763149878
+Z17 8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/color.sv
+Z18 FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/color.sv
+!i122 15
+L0 6216 14
+R5
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/color.sv|
+Z19 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/color.sv|
+!i113 1
+R7
+R8
+R9
+vcontrol_unit
+R1
+Z20 !s110 1763150679
+!i10b 1
+!s100 lo^Fh]6FS7ZgUgkoA51Te3
+R3
+IRk5U6zXJ3gZ41ddCK3=a>3
+R4
+S1
+R0
+w1763145917
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/control_unit.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/control_unit.sv
+!i122 10
+L0 1 225
+R5
+r1
+!s85 0
+31
+Z21 !s108 1763150679.000000
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/control_unit.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/control_unit.sv|
+!i113 1
+R7
+R8
+R9
+vfont_renderer
+R1
+R15
+!i10b 1
+!s100 UMI[JA=ER[Ve3DVb4HkcA2
+R3
+Ij9E^N`Si1=Z^@5D:lgaOm3
+R4
+S1
+R0
+R16
+R17
+R18
+!i122 15
+L0 6329 24
+R5
+r1
+!s85 0
+31
+R14
+Z22 !s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/color.sv|
+R19
+!i113 1
+R7
+R8
+R9
+vfontrom
+R1
+R15
+!i10b 1
+!s100 8U];G:6o1cDYN3mfmBIzY2
+R3
+IPj:bNR^2f8[]0U1Die?VL0
+R4
+S1
+R0
+R16
+R17
+R18
+!i122 15
+L0 6307 16
+R5
+r1
+!s85 0
+31
+R14
+R22
+R19
+!i113 1
+R7
+R8
+R9
+vhexa
+R1
+R2
+!i10b 1
+!s100 P8hEh9X_i6RbM;TdfZglb3
+R3
+I93Ce[;nz2kXXh7b7S64?R2
+R4
+S1
+R0
+w1762372982
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/hexa.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/hexa.sv
+!i122 5
+L0 1 137
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/hexa.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/hexa.sv|
+!i113 1
+R7
+R8
+R9
+vimmediate_generator
+R1
+R13
+!i10b 1
+!s100 ]UTdQoBe0zXEamG@2R<W51
+R3
+IfJBzmCS]_40AIP?zfO@E`0
+R4
+S1
+R0
+w1763149288
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/immediate_generator.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/immediate_generator.sv
+!i122 12
+L0 1 19
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/immediate_generator.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/immediate_generator.sv|
+!i113 1
+R7
+R8
+R9
+vmultiplexer
+R1
+R20
+!i10b 1
+!s100 n>QV82neFDMHTDBbDU=dn3
+R3
+I>7EGIhk87KULLcddAPWhQ0
+R4
+S1
+R0
+Z23 w1763147924
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer.sv
+!i122 11
+L0 1 15
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer.sv|
+!i113 1
+R7
+R8
+R9
+vmultiplexer_3in
+R1
+R13
+!i10b 1
+!s100 <_1nQV96=FLNCIkifE?CY2
+R3
+I?6S@GM>B1eg2<mj?MCK]W0
+R4
+S1
+R0
+R23
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer_3in.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer_3in.sv
+!i122 13
+L0 1 17
+R5
+r1
+!s85 0
+31
+R14
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer_3in.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/multiplexer_3in.sv|
+!i113 1
+R7
+R8
+R9
+vprogram_counter
+R1
+R2
+!i10b 1
+!s100 M<86a9]Il_@;fOBXA=LIL2
+R3
+IdkomOHMdVnG<b7B0_?EoQ3
+R4
+S1
+R0
+w1762368343
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/program_counter.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/program_counter.sv
+!i122 6
+L0 1 21
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/program_counter.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/program_counter.sv|
+!i113 1
+R7
+R8
+R9
+vregister_unit
+R1
+R20
+!i10b 1
+!s100 jGGkbm;c_FTJH2mC?eW283
+R3
+I=53k193zMX2VlDHzEZ@6J1
+R4
+S1
+R0
+w1763145699
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/register_unit.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/register_unit.sv
+!i122 9
+L0 1 38
+R5
+r1
+!s85 0
+31
+R21
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/register_unit.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/register_unit.sv|
+!i113 1
+R7
+R8
+R9
+vtop_level
+R1
+Z24 !s110 1763150676
+!i10b 1
+!s100 0kN2mDITJLf8^bm?bkhUX1
+R3
+INF]`W`GZAd]6N18VZ_ida1
+R4
+S1
+R0
+w1763147535
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/top_level.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/top_level.sv
+!i122 0
+L0 1 293
+R5
+r1
+!s85 0
+31
+Z25 !s108 1763150676.000000
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/top_level.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/top_level.sv|
+!i113 1
+R7
+R8
+R9
+vtranslator
+R1
+R15
+!i10b 1
+!s100 9Oi3VOX8;amP5L8k46ho`2
+R3
+ID36I?UWP@R>GW5Z7A64Wb0
+R4
+S1
+R0
+R16
+R17
+R18
+!i122 15
+L0 6360 11
+R5
+r1
+!s85 0
+31
+R14
+R22
+R19
+!i113 1
+R7
+R8
+R9
+vvga_controller_1280x800
+R1
+R15
+!i10b 1
+!s100 fm5jS;<SiPC:l:Qd8j3mo3
+R3
+IXnY?6k>9Geze<IfFWSV[G2
+R4
+S1
+R0
+R16
+R17
+R18
+!i122 15
+L0 6237 64
+R5
+r1
+!s85 0
+31
+R14
+R22
+R19
+!i113 1
+R7
+R8
+R9
+vvgaClock
+R1
+R10
+!i10b 1
+!s100 f`4RYNzo_Bl_:ljVEO=f02
+R3
+ITT9BmH5Xf<@F85nIS<?9P0
+R4
+S1
+R0
+w1761401215
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/vgaClock.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/vgaClock.sv
+!i122 4
+L0 6 15
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/vgaClock.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/vgaClock.sv|
+!i113 1
+R7
+!s92 -sv -work work +incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis
+R9
+nvga@clock
+vvgaClock_video_pll_0
+R1
+R10
+!i10b 1
+!s100 UR>54E>a5M14Zl;Q]Je0=0
+R3
+IU`[jVLM1o]4YUAhIbN:G30
+R4
+S1
+R0
+w1761401305
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0.sv
+!i122 2
+L0 9 24
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0.sv|
+!i113 1
+R7
+R12
+R9
+nvga@clock_video_pll_0
+vvgaClock_video_pll_0_video_pll
+R1
+R24
+!i10b 1
+!s100 Y@Y]RQ_D7;T9CNf5H=9?`0
+R3
+IA=Y]Vgi_ZOJ63Z??nj1JV3
+R4
+S1
+R0
+w1761401348
+8C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0_video_pll.sv
+FC:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0_video_pll.sv
+!i122 1
+L0 2 91
+R5
+r1
+!s85 0
+31
+R25
+!s107 C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0_video_pll.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules|C:/Users/arian/OneDrive/Documentos/Arqui/Processer/riscvpc/vgaClock/synthesis/submodules/vgaClock_video_pll_0_video_pll.sv|
+!i113 1
+R7
+R12
+R9
+nvga@clock_video_pll_0_video_pll

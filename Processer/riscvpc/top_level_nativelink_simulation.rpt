@@ -1,5 +1,4 @@
 Info: Start Nativelink Simulation process
-Info: NativeLink has detected Verilog design -- Verilog simulation models will be used
 
 ========= EDA Simulation Settings =====================
 
@@ -8,7 +7,7 @@ Family                :  cyclonev
 Quartus root          :  c:/intelfpga/23.1std/quartus/bin64/
 Quartus sim root      :  c:/intelfpga/23.1std/quartus/eda/sim_lib
 Simulation Tool       :  questa intel fpga
-Simulation Language   :  verilog
+Simulation Language   :  systemverilog
 Simulation Mode       :  GUI
 Sim Output File       :  
 Sim SDF file          :  
@@ -18,5 +17,6 @@ Sim dir               :  simulation\questa
 
 Info: Starting NativeLink simulation with Questa Intel FPGA software
 Sourced NativeLink script c:/intelfpga/23.1std/quartus/common/tcl/internal/nativelink/modelsim.tcl
+Warning: File top_level_run_msim_rtl_systemverilog.do already exists - backing up current file as top_level_run_msim_rtl_systemverilog.do.bak3
 Info: Spawning Questa Intel FPGA Simulation software 
 Info: NativeLink simulation flow was successful
